@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (keep directory placeholders)
+data/*
+!data/**/
+!data/**/.gitkeep
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
